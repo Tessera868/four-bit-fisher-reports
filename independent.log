@@ -1,0 +1,15 @@
+independent optimum with 2 report labels: 3/1
+independent optimum with 4 report labels: 6/1
+independent optimum with 8 report labels: 9/1
+root sizes 1, 15: 4009/280
+root sizes 2, 14: 435/28
+root sizes 3, 13: 4079/260
+root sizes 4, 12: 17/1
+root sizes 5, 11: 3481/220
+root sizes 6, 10: 329/20
+root sizes 7, 9: 2747/168
+root sizes 8, 8: 17/1
+unquotiented evaluated 853713375 candidates; best 196035840/11531520, first node=1482, n2=1,n3=2
+coarse 1482 eb7d; trace=2/1
+middle 1482 2841 4128 8214; trace=6/1
+fine 1400 0082 2800 0041 4100 0028 8200 0014; trace=9/1

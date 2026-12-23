@@ -1,0 +1,5 @@
+PASS fisher_tree
+PASS fisher_partitions
+PASS independent
+PASS binary_reference
+ALL FOUR REPLAYS MATCH

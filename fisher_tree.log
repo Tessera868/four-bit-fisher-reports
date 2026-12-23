@@ -1,0 +1,24 @@
+prefix through depth 1 optimum sum = 34594560/11531520
+prefix through depth 2 optimum sum = 103783680/11531520
+prefix through depth 3 optimum sum = 196035840/11531520
+binary only, root 1:15: 383/35
+binary only, root 2:14: 709/56
+binary only, root 3:13: 7157/520
+binary only, root 4:12: 15/1
+binary only, root 5:11: 6639/440
+binary only, root 6:10: 319/20
+binary only, root 7:9: 671/42
+binary only, root 8:8: 17/1
+optimum unbalanced sum=17/1; unordered partitions considered=43079488
+depth 0: ffff -> c33c + 3cc3; children cost 23063040
+depth 1: c33c -> 4128 + 8214; children cost 34594560
+depth 2: 4128 -> 4100 + 0028; children cost 25945920
+depth 2: 8214 -> 8200 + 0014; children cost 25945920
+depth 1: 3cc3 -> 1482 + 2841; children cost 34594560
+depth 2: 1482 -> 1400 + 0082; children cost 25945920
+depth 2: 2841 -> 2800 + 0041; children cost 25945920
+optimal depth 1: 1 distinct cells; 4 distinct optimal splits; shape 16=(8,8)
+optimal depth 2: 8 distinct cells; 14 distinct optimal splits; shape 8=(4,4)
+optimal depth 3: 20 distinct cells; 44 distinct optimal splits; shape 4=(1,3) 4=(2,2)
+optimal trees by count of unbalanced last splits: 147 576 960 768 256
+number of unordered optimal complete 3-stage trees: 2707

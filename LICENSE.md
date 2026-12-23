@@ -1,8 +1,8 @@
 # Licensing
 
-- Original manuscript PAPER.md and PAPER.pdf: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ .
+- Original research manuscripts and mathematical notes (*.md, *.pdf): Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ .
 - Original software source files (*.cpp, *.py): MIT License, below.
-- Computational logs accompanying the original software: MIT to the extent rights exist.
+- Computational logs, numeric certificates and tables accompanying the original software: MIT to the extent rights exist.
 - Third-party contributions or source material remain under their original licenses. The cited paper by Willy Nilsson is attributed in PAPER.md. No copy of its manuscript or software is included.
 
 ## MIT License

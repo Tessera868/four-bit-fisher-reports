@@ -12,3 +12,14 @@ For the 16-state model in Nilsson (2026), the unrestricted nested 2/4/8-partitio
 - [Research note (PDF)](PAPER.pdf)
 - [Research note (Markdown)](PAPER.md)
 - [License and credit](LICENSE.md)
+
+## Version 2: all nonnegative coordinate weights
+
+A complete six-weight mathematical extension, with independent exact checking of all extreme rays and a classification of the fixed-weight optima:
+- [General theorem](GLOBAL_THEOREM.pdf) ([Markdown](GLOBAL_THEOREM.md))
+- [Compact fixed-weight upper certificate](SHORT_PROOF.md)
+- [All-optimum census](CENSUS.md) (7,151 arbitrary hierarchies)
+- [Local sensitivity](SENSITIVITY.md)
+- [Complete source, certificate, and replay bundle](Tessera_Fisher_All_Weights_v2.zip)
+
+Extract the bundle and run `python3 REPRODUCE_ALL.py` (Python 3.10+, C++17 compiler; no network). The original release remains available in commit 4860453f9b4bc2ef7c9b5343168ab54a12cdaa2b. The all-weight result is a finite computer-assisted proof, not a claim of human peer review or universal optimality for unrelated models.

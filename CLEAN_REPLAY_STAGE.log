@@ -1,0 +1,12 @@
+MATCH verify_witnesses.log
+MATCH verify_flags.log
+MATCH audit_cdd.log
+MATCH chamber_rays.tsv
+MATCH flag_weights.ine
+MATCH full_dd.tsv
+MATCH stage_rays.tsv
+MATCH chamber_search.log
+MATCH independent_chamber.log
+MATCH balanced_all.log
+MATCH balanced_independent.log
+ALL STAGE-PRIORITY THEOREM REPLAYS MATCH
